@@ -1,4 +1,4 @@
-# 👋 Hi, I'm James
+# 👋 Hi, I'm Cody Lee Berry
 
 <h3 align="center">Senior Full Stack Software Engineer | AI Engineering | Backend & Distributed Systems</h3>
 
