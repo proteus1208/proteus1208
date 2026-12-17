@@ -22,7 +22,7 @@ My engineering experience spans multiple industries, including FinTech, Enterpri
 
 I specialize in building robust backend architectures, developing modern web applications, integrating LLM-powered systems, and optimizing complex data-intensive applications.
 
-- 💻 Building scalable applications with **Python, Java, React, and TypeScript**.
+- 💻 Building scalable applications with **Python, C#, Java, React, and TypeScript**.
 - 🤖 Developing AI-powered applications using **LLMs, RAG, AI Agents, and MCP**.
 - ⚙️ Designing distributed systems and microservices architectures.
 - ☁️ Working with cloud infrastructure across AWS, Azure, and Google Cloud.
